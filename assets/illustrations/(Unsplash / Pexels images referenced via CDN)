@@ -1,0 +1,16 @@
+<!-- Unsplash / Pexels images referenced via CDN -->
+<!-- Example illustrations for the To-Do List application -->
+<!-- You can replace the URLs with your preferred images from Unsplash or Pexels -->
+
+<!-- Background Image -->
+<link rel="preload" href="https://images.unsplash.com/photo-1517841905240-4729888e3b1e" as="image">
+<!-- Illustration 1 -->
+<img src="https://images.unsplash.com/photo-1517841905240-4729888e3b1e" alt="Motivational Background" style="display:none;">
+
+<!-- Empty State Illustration -->
+<link rel="preload" href="https://images.unsplash.com/photo-1588702547920-1c8e2c5e7f3e" as="image">
+<img src="https://images.unsplash.com/photo-1588702547920-1c8e2c5e7f3e" alt="Empty State Illustration" style="display:none;">
+
+<!-- Task Management Illustration -->
+<link rel="preload" href="https://images.unsplash.com/photo-1588702547920-1c8e2c5e7f3e" as="image">
+<img src="https://images.unsplash.com/photo-1588702547920-1c8e2c5e7f3e" alt="Task Management" style="display:none;">

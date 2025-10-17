@@ -1,0 +1,13 @@
+<!-- This file contains references to notification sounds that are included via CDN. -->
+
+<!-- Notification sound for task added -->
+<audio id="task-added" src="https://www.soundjay.com/button/sounds/button-3.mp3" preload="auto"></audio>
+
+<!-- Notification sound for task completed -->
+<audio id="task-completed" src="https://www.soundjay.com/button/sounds/button-9.mp3" preload="auto"></audio>
+
+<!-- Notification sound for task deleted -->
+<audio id="task-deleted" src="https://www.soundjay.com/button/sounds/button-10.mp3" preload="auto"></audio>
+
+<!-- Notification sound for task reminder -->
+<audio id="task-reminder" src="https://www.soundjay.com/button/sounds/button-11.mp3" preload="auto"></audio>
